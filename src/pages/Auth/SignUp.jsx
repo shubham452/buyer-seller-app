@@ -2,7 +2,8 @@ import React from "react";
 import { useNavigate } from "react-router-dom";
 export default function SignUp({ onSwitch }) {
     const navigate = useNavigate();
-    const handleClick=()=>{
+    const handleClick=(e)=>{
+        e.preventDefault();
         navigate('/home');
     }
     return (
